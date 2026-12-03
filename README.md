@@ -1,6 +1,15 @@
-# [Swift UI](https://getstream.io/tutorials/ios-chat/) AI components Sample App
+> [!CAUTION]
+> ## ⚠️ This is a legacy sample app. It is deprecated.
+>
+> 🚫 **Do not start new projects from `stream-chat-ai-assistant-swift`.**
+>
+> ✅ **Use the iOS sample in [`chat-ai-samples`](https://github.com/GetStream/chat-ai-samples/tree/main/ios) instead.** It is the maintained AI assistant sample for iOS.
+>
+> 🔁 **Building your own assistant?** The AI components this sample uses now ship as the `StreamChatAI` library of [`stream-chat-swift`](https://github.com/GetStream/stream-chat-swift#ai-components). The [docs](https://getstream.io/chat/docs/sdk/ios/ai-integrations/overview/) describe the current API.
 
-This repository contains a sample AI assistant app that integrates Stream's [AI UI components](https://github.com/GetStream/stream-chat-swift-ai.git), as well as the [ StreamChatSwiftUI SDK](https://github.com/GetStream/stream-chat-swiftui.git). The sample shows how to render responses from LLM providers such as ChatGPT, Gemini, Anthropic or any custom backend by using our AI components and server-side SDKs. Our UI components are able to render Markdown, Code blocks, tables, thinking indicators, images, etc.
+# Legacy [Swift UI](https://getstream.io/tutorials/ios-chat/) AI components Sample App
+
+This legacy repository contains a sample AI assistant app that integrates Stream's [AI UI components](https://github.com/GetStream/stream-chat-swift-ai.git), as well as the [ StreamChatSwiftUI SDK](https://github.com/GetStream/stream-chat-swiftui.git). The sample shows how to render responses from LLM providers such as ChatGPT, Gemini, Anthropic or any custom backend by using our AI components and server-side SDKs. Our UI components are able to render Markdown, Code blocks, tables, thinking indicators, images, etc.
 
 The sample shows you how to integrate the following views:
 - `StreamingMessageView` - a component that is able to render text, markdown and code in real-time, using character-by-character animation, similar to ChatGPT.
